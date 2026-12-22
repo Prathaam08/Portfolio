@@ -1,887 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pratham's Portfolio</title>
-
-  <meta name="description" content="A modern, responsive portfolio showcasing skills, projects, timeline, and certifications." />
-  <meta name="keywords" content="portfolio, resume, personal website, web developer, projects, certificates, timeline" />
+  <title>Pratham More — Software Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Pratham More, an Information Technology engineering student and aspiring software developer building web apps with Python, JavaScript, Flask, Node.js and MongoDB, with a strong interest in AI and machine learning." />
+  <meta name="keywords" content="Pratham More, software developer, full-stack developer, Python developer, web developer portfolio, AI, machine learning, Flask, Node.js" />
   <meta name="author" content="Pratham More" />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="canonical" href="https://pratham-portfolio-08.onrender.com/" />
 
-<meta property="og:title" content="Pratham's Portfolio" />
-<meta property="og:description" content="A modern, responsive portfolio showcasing projects, skills, and certifications." />
-<meta property="og:image" content="https://pratham-portfolio-08.onrender.com/assets/images/preview.jpg" />
-<meta property="og:url" content="https://pratham-portfolio-08.onrender.com" />
-<meta property="og:type" content="website" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pratham More — Software Developer" />
+  <meta property="og:description" content="Aspiring IT engineer building responsive web experiences and AI-powered tools with Python, JavaScript, Flask, Node.js and MongoDB." />
+  <meta property="og:image" content="https://pratham-portfolio-08.onrender.com/assets/images/preview.jpg" />
+  <meta property="og:url" content="https://pratham-portfolio-08.onrender.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pratham More — Software Developer" />
+  <meta name="twitter:description" content="Projects, skills, certifications and a live GitHub dashboard." />
+  <meta name="twitter:image" content="https://pratham-portfolio-08.onrender.com/assets/images/preview.jpg" />
 
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Pratham's Portfolio" />
-<meta name="twitter:description" content="Check out my portfolio featuring projects, skills, and achievements!" />
-<meta name="twitter:image" content="https://pratham-portfolio-08.onrender.com/assets/images/preview.jpg" />
-
-
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-  />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800&display=swap"
-    rel="stylesheet"
-  />
-
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
   <link rel="stylesheet" href="assets/css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Pratham More",
+    "url": "https://pratham-portfolio-08.onrender.com/",
+    "email": "mailto:morepratham48@gmail.com",
+    "jobTitle": "Aspiring Software Developer",
+    "description": "Information Technology engineering student building web applications and AI/ML projects with Python, JavaScript, Flask, Node.js and MongoDB.",
+    "sameAs": [
+      "https://github.com/Prathaam08",
+      "https://www.linkedin.com/in/pratham-more-75636b281/"
+    ],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "A.C. Patil College of Engineering" }
+  }
+  </script>
 </head>
 
-  <body>
-    <!-- Header & Navigation -->
-    <header id="header">
-      <div class="container nav-container">
-        <a href="#" class="logo"
-          ><i class="fas fa-code"></i><span>Portfolio</span></a
-        >
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-        <nav>
-          <ul class="nav-menu">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#journey">Journey</a></li>
-            <li><a href="#certificates">Certificates</a></li>
-            <li><a href="#portfolio">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
+  <!-- Header & Navigation -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo"><i class="fas fa-code" aria-hidden="true"></i>Pratham<span class="logo-dot">.</span></a>
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav aria-label="Primary">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#dashboard">Dashboard</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="nav-resume"><a class="btn btn-primary btn-sm" href="#resume">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-          <button class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-          </button>
-        </nav>
-      </div>
-    </header>
-
-    <!-- Hero Section -->
+  <main id="main">
+    <!-- Hero -->
     <section id="home" class="hero">
-      <div class="container">
-        <div class="hero-content">
-          <h1>
-            Hello, I'm <span>Pratham More</span> <br />Aspiring IT Engineer
-          </h1>
-          <p>
-            I craft beautiful, responsive digital experiences with modern
-            technologies. Passionate about clean code, intuitive design, and
-            seamless user journeys. I'm deeply enthusiastic about Artificial
-            Intelligence and Machine Learning.
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal>
+          <span class="availability"><span class="pulse" aria-hidden="true"></span>Open to software developer internships</span>
+          <h1>Hi, I&rsquo;m <span class="grad">Pratham More</span></h1>
+          <p class="hero-role"><span id="role-rotator">Software Developer</span><span class="cursor" aria-hidden="true">|</span></p>
+          <p class="hero-lede">
+            I craft beautiful, responsive digital experiences with modern technologies — passionate about
+            clean code, intuitive design, and seamless user journeys. Deeply enthusiastic about Artificial
+            Intelligence and Machine Learning, and currently pursuing a Bachelor&rsquo;s in Information Technology.
           </p>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="assets/resume/Pratham_Resume.pdf" class="btn btn-ghost" download>
+              <i class="fas fa-download" aria-hidden="true"></i> Download Resume
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a class="icon-btn" href="https://github.com/Prathaam08" target="_blank" rel="noopener" aria-label="GitHub profile"><i class="fab fa-github" aria-hidden="true"></i></a>
+            <a class="icon-btn" href="https://www.linkedin.com/in/pratham-more-75636b281/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          </div>
+          <div class="hero-meta">
+            <span><i class="fas fa-location-dot" aria-hidden="true"></i>Ulhasnagar, India</span>
+            <span><i class="fas fa-graduation-cap" aria-hidden="true"></i>B.E. Information Technology (2022&ndash;2026)</span>
+            <span><i class="fas fa-brain" aria-hidden="true"></i>Web development &middot; AI / ML</span>
+          </div>
+        </div>
 
-          <div class="hero-btns">
-            <a href="#journey" class="btn">View Journey</a>
-            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        <div class="hero-visual" data-reveal>
+          <div class="hero-glow" aria-hidden="true"></div>
+          <span class="orbit-chip"><i class="fab fa-python" aria-hidden="true"></i> Python &middot; JavaScript &middot; Flask</span>
+          <div class="profile-card">
+            <img src="assets/images/profile_photo.jpeg" alt="Portrait of Pratham More" width="640" height="640" fetchpriority="high" />
+          </div>
+          <div class="code-chip" aria-hidden="true">
+            <span class="k">const</span> developer = {<br />
+            &nbsp;&nbsp;focus: [<span class="s">&quot;clean code&quot;</span>, <span class="s">&quot;AI/ML&quot;</span>],<br />
+            &nbsp;&nbsp;hireable: <span class="f">true</span><br />
+            };
           </div>
         </div>
       </div>
-
-      <!-- <div class="hero-image">
-        <img
-          src="/assets/images/profile_photo.jpeg"
-          alt="Developer"
-        />
-      </div> -->
-
-      <div class="floating floating-1"></div>
-      <div class="floating floating-2"></div>
-      <div class="floating floating-3"></div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
+    <!-- About -->
+    <section id="about">
       <div class="container">
-        <div class="section-title">
-          <h2>About Me</h2>
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">About Me</span>
+          <h2>Curious about how things work</h2>
+          <p>From front-end design to back-end logic, I enjoy building things that work well for people.</p>
         </div>
-
-        <div class="about-content">
-          <div class="about-image">
-            <img src="/assets/images/profile_photo.jpeg" alt="About Me" />
+        <div class="about-grid">
+          <div class="about-photo" data-reveal>
+            <img src="assets/images/profile_photo.jpeg" alt="Pratham More" loading="lazy" decoding="async" width="640" height="640" />
           </div>
-
-          <div class="about-text">
+          <div class="about-copy" data-reveal>
             <h3>Aspiring IT Engineer</h3>
             <p>
-              I'm an Information Technology engineering student with a passion
-              for coding.Currently, I'm sharpening my skills and building
-              projects that allow me to explore the endless possibilities of the
-              digital world. From front-end design to back-end logic, I enjoy
-              creating seamless user experiences and diving into new
-              technologies.
+              I&rsquo;m an <strong>Information Technology engineering student</strong> with a passion for coding.
+              I&rsquo;m sharpening my skills and building projects that let me explore the endless possibilities
+              of the digital world — from front-end design to back-end logic, practicing how to create seamless
+              user experiences and diving into new technologies along the way.
             </p>
             <p>
-              My journey is fueled by curiosity, and I'm excited about learning
-              every step of the way. I'm always looking for new challenges and
-              opportunities to grow in the ever-evolving world of technology.
+              My journey is fueled by curiosity. I treat every project as a way to understand a problem properly:
+              break it down, build the smallest working version, then refine it. I&rsquo;m always looking for new
+              challenges and opportunities to grow in the ever-evolving world of technology, with a goal of
+              becoming a professional software developer.
             </p>
-
-            <div class="skills">
-              <span class="skill"><i class="fab fa-html5"></i> HTML5</span>
-              <span class="skill"><i class="fab fa-css3-alt"></i> CSS3</span>
-              <!-- <span class="skill"><i class="fab fa-js"></i> JavaScript</span> -->
-              <!-- <span class="skill"><i class="fab fa-java"></i> Java</span> -->
-              <span class="skill"><i class="fab fa-python"></i>Python</span>
-              <span class="skill"
-                ><i class="fas fa-mobile-alt"></i> Responsive</span
-              >
+            <div class="highlight-cards">
+              <div class="highlight-card">
+                <i class="fas fa-code" aria-hidden="true"></i>
+                <h4>Clean, responsive builds</h4>
+                <p>Interfaces and apps designed to work well on every screen size.</p>
+              </div>
+              <div class="highlight-card">
+                <i class="fas fa-brain" aria-hidden="true"></i>
+                <h4>AI / ML curiosity</h4>
+                <p>NLP, transformers and generative AI — explored through real projects and certifications.</p>
+              </div>
+              <div class="highlight-card">
+                <i class="fas fa-seedling" aria-hidden="true"></i>
+                <h4>Continuous learning</h4>
+                <p>A steady habit of courses, certifications, and learning by building.</p>
+              </div>
             </div>
-
-            <a
-              href="assets/resume/Pratham_Resume.pdf"
-              class="btn"
-              download
-              class="resume-download-btn"
-            >
-              <i class="fas fa-download"></i> Download Resume
+            <a href="assets/resume/Pratham_Resume.pdf" class="btn btn-primary" download>
+              <i class="fas fa-download" aria-hidden="true"></i> Download Resume
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Journey Section -->
-    <section id="journey" class="journey">
+    <!-- Skills -->
+    <section id="skills">
       <div class="container">
-        <div class="section-title">
-          <h2>My Professional Journey</h2>
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Skills &amp; Technologies</span>
+          <h2>What I work with</h2>
+          <p>Technologies evidenced by my projects, coursework, and this website itself.</p>
         </div>
+        <div class="skills-grid">
+          <div class="skill-card" data-reveal>
+            <h3><i class="fas fa-terminal" aria-hidden="true"></i> Programming Languages</h3>
+            <ul class="chip-list">
+              <li class="chip"><i class="fab fa-python" aria-hidden="true"></i>Python</li>
+              <li class="chip"><i class="fab fa-js" aria-hidden="true"></i>JavaScript</li>
+              <li class="chip"><i class="fab fa-html5" aria-hidden="true"></i>HTML5</li>
+              <li class="chip"><i class="fab fa-css3-alt" aria-hidden="true"></i>CSS3</li>
+              <li class="chip"><i class="fas fa-database" aria-hidden="true"></i>SQL (coursework)</li>
+            </ul>
+          </div>
+          <div class="skill-card" data-reveal>
+            <h3><i class="fas fa-display" aria-hidden="true"></i> Frontend Development</h3>
+            <ul class="chip-list">
+              <li class="chip"><i class="fab fa-html5" aria-hidden="true"></i>Semantic HTML</li>
+              <li class="chip"><i class="fab fa-css3-alt" aria-hidden="true"></i>CSS3 &amp; responsive design</li>
+              <li class="chip"><i class="fab fa-js" aria-hidden="true"></i>Vanilla JavaScript</li>
+              <li class="chip"><i class="fas fa-mobile-screen" aria-hidden="true"></i>Mobile-first layouts</li>
+            </ul>
+          </div>
+          <div class="skill-card" data-reveal>
+            <h3><i class="fas fa-server" aria-hidden="true"></i> Backend Development</h3>
+            <ul class="chip-list">
+              <li class="chip"><i class="fab fa-python" aria-hidden="true"></i>Flask</li>
+              <li class="chip"><i class="fab fa-node-js" aria-hidden="true"></i>Node.js &amp; Express</li>
+              <li class="chip"><i class="fas fa-plug" aria-hidden="true"></i>REST API integration</li>
+              <li class="chip"><i class="fas fa-key" aria-hidden="true"></i>Session-based auth</li>
+            </ul>
+          </div>
+          <div class="skill-card" data-reveal>
+            <h3><i class="fas fa-database" aria-hidden="true"></i> Databases</h3>
+            <ul class="chip-list">
+              <li class="chip"><i class="fas fa-leaf" aria-hidden="true"></i>MongoDB (WordVoyage)</li>
+              <li class="chip"><i class="fas fa-database" aria-hidden="true"></i>SQL fundamentals</li>
+            </ul>
+          </div>
+          <div class="skill-card" data-reveal>
+            <h3><i class="fas fa-robot" aria-hidden="true"></i> AI / ML &amp; Data</h3>
+            <ul class="chip-list">
+              <li class="chip"><i class="fas fa-language" aria-hidden="true"></i>NLP</li>
+              <li class="chip"><i class="fas fa-brain" aria-hidden="true"></i>Transformers / DistilBERT</li>
+              <li class="chip"><i class="fas fa-chart-line" aria-hidden="true"></i>TextBlob sentiment analysis</li>
+              <li class="chip"><i class="fas fa-chart-bar" aria-hidden="true"></i>Scikit-learn &amp; visualization</li>
+              <li class="chip"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>Generative AI (OCI certified)</li>
+            </ul>
+          </div>
+          <div class="skill-card" data-reveal>
+            <h3><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i> Tools &amp; Platforms</h3>
+            <ul class="chip-list">
+              <li class="chip"><i class="fab fa-git-alt" aria-hidden="true"></i>Git &amp; GitHub</li>
+              <li class="chip"><i class="fas fa-cloud" aria-hidden="true"></i>Render / Vercel deployments</li>
+              <li class="chip"><i class="fab fa-streamlit" aria-hidden="true"></i>Streamlit</li>
+              <li class="chip"><i class="fas fa-cloud" aria-hidden="true"></i>Oracle Cloud (OCI)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <div class="timeline-container">
-          <div class="timeline-item">
-            <div class="timeline-date">2020</div>
-            <div class="timeline-content">
-              <h3>10th Grade</h3>
-              <p>
-                Completed my 10th grade from SSN High School. I developed a keen
-                interest in technology and science during this period, which
-                sparked my passion for programming.
-              </p>
+    <!-- Developer Dashboard -->
+    <section id="dashboard">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Developer Dashboard</span>
+          <h2>Live from GitHub</h2>
+          <p>Fetched in real time from the public GitHub API for <a href="https://github.com/Prathaam08" target="_blank" rel="noopener">@Prathaam08</a> — cached locally for an hour, with a graceful fallback if the API is unavailable.</p>
+        </div>
+        <div class="dashboard-panel" data-reveal>
+          <div id="dashboard-body">
+            <div class="gh-skeleton-grid" aria-hidden="true"><div class="gh-skel"></div><div class="gh-skel"></div><div class="gh-skel"></div><div class="gh-skel"></div></div>
+            <p class="gh-status" role="status">Loading live GitHub data…</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Featured Projects</span>
+          <h2>Things I&rsquo;ve built</h2>
+          <p>Real projects from my GitHub — open any case study for the problem, solution, architecture, and what I learned building it.</p>
+        </div>
+        <div class="filter-bar" id="project-filters" role="group" aria-label="Filter projects by category" data-reveal>
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Apps</button>
+          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI / ML</button>
+          <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
+          <button type="button" class="filter-btn" data-filter="data" aria-pressed="false">Data &amp; Dashboards</button>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+        <p class="projects-empty" id="projects-empty" hidden>No projects match this filter yet.</p>
+        <p style="text-align:center; margin-top:34px;" data-reveal>
+          <a class="btn btn-ghost" href="https://github.com/Prathaam08?tab=repositories" target="_blank" rel="noopener">
+            <i class="fab fa-github" aria-hidden="true"></i> Browse all repositories on GitHub
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Journey / Experience -->
+    <section id="journey">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Experience &amp; Learning Journey</span>
+          <h2>My journey so far</h2>
+          <p>Education and the milestones that shaped my path into software development.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item" data-reveal>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">2020</span>
+              <h3>10th Grade — SSN High School</h3>
+              <p>Completed my 10th grade from SSN High School. I developed a keen interest in technology and science during this period, which sparked my passion for programming.</p>
             </div>
           </div>
-
-          <div class="timeline-item">
-            <div class="timeline-date">2022</div>
-            <div class="timeline-content">
-              <h3>12th Grade</h3>
-              <p>
-                Graduated from 12th grade with a focus on science. I prepared
-                for CET entrance exams to pursue engineering.
-              </p>
+          <div class="timeline-item" data-reveal>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">2022</span>
+              <h3>12th Grade — Science</h3>
+              <p>Graduated from 12th grade with a focus on science. I prepared for CET entrance exams to pursue engineering.</p>
             </div>
           </div>
-
-          <div class="timeline-item">
-            <div class="timeline-date">2022 - <span>2026</span></div>
-            <div class="timeline-content">
+          <div class="timeline-item" data-reveal>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">2022 &ndash; 2026</span>
               <h3>Bachelor of Engineering in Information Technology</h3>
-              <p>
-                Currently pursuing a Bachelor's degree in Engineering at A.C
-                Patil College of Engineering, specializing in Information
-                Technology. I'm working on projects that combine my passion for
-                coding , AI & Ml and web development.
-              </p>
+              <p>Currently pursuing a Bachelor&rsquo;s degree in Engineering at A.C. Patil College of Engineering, specializing in Information Technology. I&rsquo;m working on projects that combine my passion for coding, AI &amp; ML, and web development.</p>
+            </div>
+          </div>
+          <div class="timeline-item" data-reveal>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">2025</span>
+              <h3>Oracle Cloud Infrastructure Certifications</h3>
+              <p>Earned Oracle&rsquo;s OCI 2025 Certified AI Foundations Associate and OCI 2025 Certified Generative AI Professional certifications — see the certificates section below.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Certificates Section -->
-    <section id="certificates" class="certificates">
+    <!-- Certificates -->
+    <section id="certificates">
       <div class="container">
-        <div class="section-title">
-          <h2>My Certificates</h2>
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Certifications</span>
+          <h2>Certificates I&rsquo;ve earned</h2>
+          <p>Coursework and certifications across AI, web development, and professional skills. Use “View Certificate” to preview any of them.</p>
         </div>
+        <div class="cert-grid" id="cert-grid"></div>
+        <noscript><p style="text-align:center;color:var(--muted)">Enable JavaScript to browse certificates, or email me for copies.</p></noscript>
+      </div>
+    </section>
 
-        <div class="certificates-grid">
-          <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/ibm.png"
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a
-                  href="assets/certificate/GettingStartedwithArtificialIntellige-IBM.pdf"
-                  class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>Getting Started with Artificial Intellige</h3>
-              <p>
-                An introductory course that explains the core concepts of AI,
-                including machine learning, deep learning, and real-world
-                applications of AI.
-              </p>
-              <div class="certificate-issuer">
-                <img
-                  src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg"
-                  alt="IBM"
-                  width="24"
-                  height="24"
-                  style="
-                    filter: brightness(0) saturate(100%) invert(72%) sepia(51%)
-                      saturate(723%) hue-rotate(158deg) brightness(104%)
-                      contrast(101%);
-                  "
-                />
-                <span>IBM Certification</span>
-              </div>
+    <!-- Resume hub -->
+    <section id="resume">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Resume Hub</span>
+          <h2>For recruiters</h2>
+          <p>Everything in one place — download the resume or preview it right here.</p>
+        </div>
+        <div class="resume-panel" data-reveal>
+          <div>
+            <h3>Pratham More — Aspiring Software Developer</h3>
+            <p>Information Technology engineering student (B.E. 2022&ndash;2026, A.C. Patil College of Engineering) building web applications with Python, JavaScript, Flask, Node.js and MongoDB, with certified foundations in AI and Generative AI from Oracle Cloud Infrastructure.</p>
+            <p>Featured work includes WordVoyage, a full-stack dictionary app with English-to-Marathi translation, and a context-aware DistilBERT sarcasm detection system — each documented with a case study above.</p>
+            <div class="resume-actions">
+              <a class="btn btn-primary" href="assets/resume/Pratham_Resume.pdf" download>
+                <i class="fas fa-download" aria-hidden="true"></i> Download Resume
+              </a>
+              <a class="btn btn-ghost" href="assets/resume/Pratham_Resume.pdf" data-pdf data-pdf-title="Pratham More — Resume" target="_blank" rel="noopener">
+                <i class="fas fa-eye" aria-hidden="true"></i> Preview Resume
+              </a>
             </div>
           </div>
-
-          <div class="certificate-item">
-            <div class="certificate-img">
-              <img src="assets/images/certificate-image/ibm.png" />
-              <div class="certificate-overlay">
-                <a
-                  href="assets/certificate/WebDevelopmentFundamentals-IBM.pdf"
-                  class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>Web Development Fundamentals</h3>
-              <p>
-                A foundational course covering HTML, CSS, JavaScript, and the
-                basics of web development. Emphasizes building responsive and
-                accessible websites.
-              </p>
-              <div class="certificate-issuer">
-                <img
-                  src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg"
-                  alt="IBM"
-                  width="24"
-                  height="24"
-                  style="
-                    filter: brightness(0) saturate(100%) invert(72%) sepia(51%)
-                      saturate(723%) hue-rotate(158deg) brightness(104%)
-                      contrast(101%);
-                  "
-                />
-                <span>IBM Certification</span>
-              </div>
-            </div>
-          </div>
-
-                    <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/oracle.jpg "
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a href="assets/certificate/oracle_foundation_certificate.pdf" class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</h3>
-              <p>Certified by Oracle University</p>
-              <p>
-                Demonstrates foundational knowledge of Artificial Intelligence and Machine Learning concepts within Oracle Cloud Infrastructure, including key services, model deployment, and responsible AI principles.
-              </p>
-              <div class="certificate-issuer">
-                <span>Oracle Certified</span>
-              </div>
-            </div>
-          </div>
-
-                              <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/oracle.jpg "
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a href="assets/certificate/oracle_genAI_certificate.pdf" class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>Oracle Cloud Infrastructure 2025 Certified Generative AI Professional</h3>
-              <p>Certified by Oracle University</p>
-              <p>
-                Validates advanced expertise in designing, training, and deploying Generative AI models using Oracle Cloud Infrastructure (OCI). Covers large language models, prompt engineering, model fine-tuning, and responsible AI implementation.
-              </p>
-              <div class="certificate-issuer">
-                <span>Oracle Certified</span>
-              </div>
-            </div>
-          </div>
-
-
-          <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/BCG_X.jpg"
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a href="assets/certificate/BCG_certificate.pdf" class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>GenAI job Stimulation</h3>
-              <p>
-                A virtual experience simulating real-world use of Generative AI
-                in business consulting, focusing on prompt crafting, analysis,
-                and ethical use.
-              </p>
-              <div class="certificate-issuer">
-                <span>BCG X Certified</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Certificate 11 -->
-          <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/tcs.png"
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a href="assets/certificate/TcsIon.pdf" class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>TCS iON Career Edge - Young Professional</h3>
-              <p>Certified by TCS ION</p>
-              <p>
-                A well-rounded employability program covering business
-                etiquette, communication, soft skills, and foundational
-                workplace readiness.
-              </p>
-              <div class="certificate-issuer">
-                <span>TCS iON Certified</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Certificate 4 -->
-          <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/accenture.jpg"
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a
-                  href="assets/certificate/Accenture certificate.pdf"
-                  class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>Developer and Technology Job Simulation</h3>
-              <p>
-                A hands-on virtual simulation where learners experience solving
-                problems using software development and business technology
-                insights.
-              </p>
-              <p>Certified by Accenture</p>
-              <div class="certificate-issuer">
-                <span>Accenture Certified</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Certificate 5 -->
-          <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/aws.jpg"
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a href="assets/certificate/AWS certificate.pdf" class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>Solution Architecture Job Simulation</h3>
-              <p>Certified by AWS</p>
-              <p>
-                Simulates the role of an AWS solution architect, covering cloud
-                infrastructure design, security, and cost optimization
-                strategies.
-              </p>
-              <div class="certificate-issuer">
-                <i class="fab fa-aws"></i>
-
-                <span>AWS Certified</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Certificate 6 -->
-          <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/linkedin.jpg"
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a
-                  href="assets/certificate/National Association of State Boards of Accountancy (NASBA).pdf"
-                  class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>What Is Generative AI?</h3>
-              <p>Certified by LinkedIn</p>
-              <p>
-                A short, informative course introducing the fundamentals of
-                Generative AI, its capabilities, and its role in the modern tech
-                landscape.
-              </p>
-              <div class="certificate-issuer">
-                <i class="fab fa-linkedin"></i>
-
-                <span>LinkedIn Learning</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Certificate 7 -->
-          <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/linkedin.jpg"
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a
-                  href="assets/certificate/linkedin-Agentic Ai.pdf"
-                  class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>Agentic AI: Business Implications and Ethical Insights</h3>
-              <p>Certified by LinkedIn</p>
-              <p>
-                Discusses how agentic AI systems interact with humans, ethical
-                considerations, and how businesses can leverage them
-                responsibly.
-              </p>
-              <div class="certificate-issuer">
-                <i class="fab fa-linkedin"></i>
-
-                <span>LinkedIn Learning</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Certificate 8 -->
-          <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/linkedin.jpg"
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a
-                  href="assets/certificate/linkedin-Prompt engineering.pdf"
-                  class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>Prompt Engineering for Generative AI (2023)</h3>
-              <p>Certified by LinkedIn</p>
-              <p>
-                Teaches techniques for crafting effective prompts to get better
-                responses from generative AI models like ChatGPT or Claude.
-              </p>
-              <div class="certificate-issuer">
-                <i class="fab fa-linkedin"></i>
-
-                <span>LinkedIn Learning</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Certificate 9 -->
-          <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/nextwave.png"
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a href="assets/certificate/next certificate.pdf" class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>Build Your Own Generative AI Model</h3>
-              <p>Certified by NextWave</p>
-              <p>
-                A practical course guiding learners through the process of
-                training and deploying a custom Generative AI model using
-                open-source tools.
-              </p>
-              <div class="certificate-issuer">
-                <span>NextWave Certified</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Certificate 10 -->
-          <!-- <div class="certificate-item">
-            <div class="certificate-img">
-              <img
-                src="assets/images/certificate-image/eduta.jpg"
-                alt="Certificate"
-              />
-              <div class="certificate-overlay">
-                <a
-                  href="assets/certificate/Public Speaking Certificate.pdf"
-                  class="btn"
-                  >View Certificate</a
-                >
-              </div>
-            </div>
-            <div class="certificate-info">
-              <h3>Public Speaking Course</h3>
-              <p>Certified by Eduta</p>
-              <p>
-                Focuses on building communication confidence, speech delivery,
-                body language, and handling public-speaking anxiety effectively.
-              </p>
-              <div class="certificate-issuer">
-                <span>Eduta Certified</span>
-              </div>
-            </div>
-          </div> -->
+          <ul class="resume-facts">
+            <li><i class="fas fa-code" aria-hidden="true"></i><span><strong>Skills:</strong> Python, JavaScript, HTML/CSS, Flask, Node.js, MongoDB, NLP</span></li>
+            <li><i class="fas fa-graduation-cap" aria-hidden="true"></i><span><strong>Education:</strong> B.E. Information Technology, A.C. Patil College of Engineering (2022&ndash;2026)</span></li>
+            <li><i class="fas fa-award" aria-hidden="true"></i><span><strong>Certifications:</strong> OCI AI Foundations Associate &amp; OCI Generative AI Professional (Oracle, 2025), plus IBM, AWS and others below</span></li>
+            <li><i class="fas fa-folder-open" aria-hidden="true"></i><span><strong>Featured projects:</strong> WordVoyage, Sarcasm Detection, Corrugate IQ, MANET Simulation</span></li>
+            <li><i class="fas fa-envelope" aria-hidden="true"></i><span><strong>Contact:</strong> morepratham48@gmail.com &middot; Ulhasnagar, India</span></li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio">
+    <!-- Contact -->
+    <section id="contact">
       <div class="container">
-        <div class="section-title">
-          <h2>My Projects</h2>
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Contact</span>
+          <h2>Let&rsquo;s build something</h2>
+          <p>Have an internship opportunity, a project idea, or just want to talk tech? Send a message below.</p>
         </div>
-
-        <div class="portfolio-grid">
-          <div class="portfolio-item">
-            <div class="portfolio-img">
-              <img
-                src="assets/images/project-images/dictionary.avif"
-                alt="Project 1"
-              />
-              <div class="portfolio-overlay">
-                <a href="https://wordvoyage.onrender.com/" class="btn"
-                  >Live Preview</a
-                >
-              </div>
+        <div class="contact-grid">
+          <div class="contact-card" data-reveal>
+            <h3>Get in touch</h3>
+            <p>I&rsquo;m open to software developer internships and learning opportunities. Reach me directly or through the form.</p>
+            <div class="contact-item">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              <div><h4>Email</h4><a href="mailto:morepratham48@gmail.com">morepratham48@gmail.com</a></div>
             </div>
-            <div class="portfolio-info">
-              <h3>Word Voyage</h3>
-              <p>
-                A dictionary application featuring Word of the Day, favorites,
-                search history, and English-to-Marathi translation.
-              </p>
-              <div class="portfolio-tags">
-                <span class="portfolio-tag">Html , css , JavaScript</span>
-                <span class="portfolio-tag">Node.js</span>
-                <span class="portfolio-tag">MongoDB</span>
-              </div>
-              <div class="github">
-                <a
-                  href="https://github.com/Prathaam08/Host-Dictionary-app"
-                  class="btnn"
-                  target="_blank"
-                  >View on GitHub</a
-                >
-              </div>
+            <div class="contact-item">
+              <i class="fas fa-location-dot" aria-hidden="true"></i>
+              <div><h4>Location</h4><p>Ulhasnagar, India</p></div>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-github" aria-hidden="true"></i>
+              <div><h4>GitHub</h4><a href="https://github.com/Prathaam08" target="_blank" rel="noopener">github.com/Prathaam08</a></div>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+              <div><h4>LinkedIn</h4><a href="https://www.linkedin.com/in/pratham-more-75636b281/" target="_blank" rel="noopener">linkedin.com/in/pratham-more-75636b281</a></div>
+            </div>
+            <div class="contact-socials">
+              <a class="icon-btn" href="https://github.com/Prathaam08" target="_blank" rel="noopener" aria-label="GitHub profile"><i class="fab fa-github" aria-hidden="true"></i></a>
+              <a class="icon-btn" href="https://www.linkedin.com/in/pratham-more-75636b281/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+              <a class="icon-btn" href="https://www.instagram.com/i.prathaam/" target="_blank" rel="noopener" aria-label="Instagram profile"><i class="fab fa-instagram" aria-hidden="true"></i></a>
             </div>
           </div>
 
-          <div class="portfolio-item">
-            <div class="portfolio-img">
-              <img
-                src="assets/images/project-images/sarcasm.jpg"
-                alt="Project 2"
-              />
-            </div>
-            <div class="portfolio-info">
-              <h3>Sarcasm Detection</h3>
-              <p>
-                A context-aware sarcasm detection system using DistilBERT,
-                incorporating situation and conversation context. Includes
-                real-time prediction, feedback loop, and model fine-tuning
-                capabilities.
-              </p>
-              <div class="portfolio-tags">
-                <span class="portfolio-tag">Python</span>
-                <span class="portfolio-tag">Flask</span>
-                <span class="portfolio-tag">Transformers</span>
-                <span class="portfolio-tag">Html , css , JavaScript</span>
-              </div>
-              <div class="github">
-                <a
-                  href="https://github.com/Prathaam08/upgraded_sarcasm"
-                  class="btnn"
-                  target="_blank"
-                  >View on GitHub</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <div class="portfolio-item">
-            <div class="portfolio-img">
-              <img
-                src="assets/images/project-images/sentiment.avif"
-                alt="Project 3"
-              />
-            </div>
-            <div class="portfolio-info">
-              <h3>Sentiment Analysis Dashboard</h3>
-              <p>
-                An interactive dashboard for analyzing sentiments from Twitter
-                and Reddit using TextBlob and visualizing the results with bar
-                charts, word clouds, and timelines.
-              </p>
-              <div class="portfolio-tags">
-                <span class="portfolio-tag">Python</span>
-                <span class="portfolio-tag">NLP</span>
-                <span class="portfolio-tag">Visualizations</span>
-              </div>
-              <div class="github">
-                <a
-                  href="https://github.com/Prathaam08/sentiment_analysis"
-                  class="btnn"
-                  target="_blank"
-                  >View on GitHub</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-      <div class="container">
-        <div class="section-title">
-          <h2>Contact Me</h2>
-        </div>
-
-        <div class="contact-container">
-          <div class="contact-info">
-            <h3>Get In Touch</h3>
-            <div class="contact-details">
-              <div class="contact-item">
-                <i class="fas fa-map-marker-alt"></i>
-                <div>
-                  <h4>Location</h4>
-                  <p>Ulhasnagar</p>
+          <div class="contact-form-panel" data-reveal>
+            <form id="contact-form" action="https://formspree.io/f/xgvoakda" method="POST" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="field-name">Your Name</label>
+                  <input id="field-name" type="text" name="name" placeholder="Your name" autocomplete="name" required />
+                </div>
+                <div class="form-group">
+                  <label for="field-email">Your Email</label>
+                  <input id="field-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required />
                 </div>
               </div>
-
-              <div class="contact-item">
-                <i class="fas fa-envelope"></i>
-                <div>
-                  <h4>Email</h4>
-                  <p>morepratham48@gmail.com</p>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <i class="fas fa-phone"></i>
-                <div>
-                  <h4>Phone</h4>
-                  <p>0000000000</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="social-links">
-              <a href="https://github.com/Prathaam08"
-                ><i class="fab fa-github"></i
-              ></a>
-              <a href="https://www.linkedin.com/in/pratham-more-75636b281/"
-                ><i class="fab fa-linkedin-in"></i
-              ></a>
-              <a href="https://www.instagram.com/i.prathaam/"
-                ><i class="fab fa-instagram"></i
-              ></a>
-            </div>
-          </div>
-
-          <div class="contact-form">
-            <form
-              id="contact-form"
-              action="https://formspree.io/f/xgvoakda"
-              method="POST"
-            >
               <div class="form-group">
-                <input
-                  type="text"
-                  name="name"
-                  placeholder="Your Name"
-                  required
-                />
+                <label for="field-subject">Subject</label>
+                <input id="field-subject" type="text" name="subject" placeholder="Internship opportunity, collaboration, …" required />
               </div>
               <div class="form-group">
-                <input
-                  type="email"
-                  name="email"
-                  placeholder="Your Email"
-                  required
-                />
+                <label for="field-message">Message</label>
+                <textarea id="field-message" name="message" placeholder="Hi Pratham, I&rsquo;d like to talk about…" required></textarea>
               </div>
-              <div class="form-group">
-                <input type="text" name="subject" placeholder="Subject" />
+              <!-- Honeypot spam trap: hidden from people, bots fill it. -->
+              <div class="hp-field" aria-hidden="true">
+                <label>Leave this field empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
               </div>
-              <div class="form-group">
-                <textarea
-                  name="message"
-                  placeholder="Your Message"
-                  required
-                ></textarea>
-              </div>
-              <button type="submit" class="btn">Send Message</button>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
             </form>
-
-            <div
-              id="form-message"
-              style="display: none; margin-top: 15px; color: green"
-            >
-              ✅ Your message has been sent successfully!
-            </div>
           </div>
         </div>
       </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer>
-      <div class="container">
-        <div class="footer-content">
-          <a href="#" class="logo logo-footer"
-            ><i class="fas fa-code"></i><span>Portfolio</span></a
-          >
-
-          <div class="social-links">
-            <a href="https://github.com/Prathaam08"
-              ><i class="fab fa-github"></i
-            ></a>
-            <a href="https://www.linkedin.com/in/pratham-more-75636b281/"
-              ><i class="fab fa-linkedin-in"></i
-            ></a>
-            <a href="https://www.instagram.com/i.prathaam/"
-              ><i class="fab fa-instagram"></i
-            ></a>
-          </div>
-
-          <div class="footer-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#journey">Journey</a>
-            <a href="#certificates">Certificates</a>
-            <a href="#portfolio">Projects</a>
-            <a href="#contact">Contact</a>
-          </div>
-
-          <p class="copyright">© 2023 Pratham More. All Rights Reserved.</p>
-        </div>
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <a href="#home" class="logo"><i class="fas fa-code" aria-hidden="true"></i>Pratham<span class="logo-dot">.</span></a>
+      <div class="hero-socials" style="margin:0">
+        <a class="icon-btn" href="https://github.com/Prathaam08" target="_blank" rel="noopener" aria-label="GitHub profile"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a class="icon-btn" href="https://www.linkedin.com/in/pratham-more-75636b281/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        <a class="icon-btn" href="https://www.instagram.com/i.prathaam/" target="_blank" rel="noopener" aria-label="Instagram profile"><i class="fab fa-instagram" aria-hidden="true"></i></a>
       </div>
-    </footer>
-
-    <script src="assets/js/main.js"></script>
-
-    <!-- Modal -->
-    <div id="certificateModal" class="modal">
-      <span class="close">&times;</span>
-      <iframe id="certificateFrame" frameborder="0"></iframe>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#dashboard">Dashboard</a><a href="#projects">Projects</a><a href="#journey">Experience</a>
+        <a href="#certificates">Certificates</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+      </nav>
+      <p class="copyright">&copy; <span id="year">2026</span> Pratham More. Built with HTML, CSS &amp; JavaScript.</p>
     </div>
+  </footer>
 
-    <script>
-      document.querySelectorAll(".certificate-overlay a").forEach((btn) => {
-        btn.addEventListener("click", function (e) {
-          e.preventDefault();
-          const modal = document.getElementById("certificateModal");
-          const frame = document.getElementById("certificateFrame");
-          const pdfPath = this.getAttribute("href");
+  <button id="to-top" aria-label="Scroll back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
 
-          if (pdfPath) {
-            frame.src = pdfPath;
-            modal.style.display = "block";
-          } else {
-            alert("PDF not found.");
-          }
-        });
-      });
+  <!-- Case-study dialog -->
+  <dialog id="case-dialog" aria-modal="true" aria-label="Project case study"></dialog>
 
-      document.querySelector(".modal .close").addEventListener("click", () => {
-        document.getElementById("certificateModal").style.display = "none";
-        document.getElementById("certificateFrame").src = "";
-      });
+  <!-- Certificate / resume PDF dialog -->
+  <dialog id="pdf-dialog" class="pdf-dialog" aria-modal="true" aria-labelledby="pdf-title">
+    <div class="pdf-dialog-head">
+      <h3 id="pdf-title">Document</h3>
+      <button type="button" class="dialog-close" data-close aria-label="Close preview"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+    </div>
+    <iframe id="pdf-frame" title="Document preview" src="about:blank"></iframe>
+  </dialog>
 
-      window.addEventListener("click", (e) => {
-        const modal = document.getElementById("certificateModal");
-        if (e.target == modal) {
-          modal.style.display = "none";
-          document.getElementById("certificateFrame").src = "";
-        }
-      });
-
-      // Form submission
-      document
-        .getElementById("contact-form")
-        .addEventListener("submit", async function (e) {
-          e.preventDefault(); // Stop form from reloading page
-
-          const form = e.target;
-          const formData = new FormData(form);
-
-          try {
-            const response = await fetch(form.action, {
-              method: form.method,
-              body: formData,
-              headers: {
-                Accept: "application/json",
-              },
-            });
-
-            if (response.ok) {
-              form.reset();
-              document.getElementById("form-message").style.display = "block";
-            } else {
-              alert("❌ There was a problem submitting the form.");
-            }
-          } catch (error) {
-            alert("❌ Failed to send message. Try again later.");
-          }
-        });
-    </script>
-  </body>
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/github-dashboard.js"></script>
+  <script>
+    /* Certificates — same documents as before, data-driven for upkeep. */
+    (function () {
+      var certs = [
+        { issuer: "IBM", title: "Getting Started with Artificial Intelligence", desc: "Core concepts of AI, including machine learning, deep learning, and real-world applications of AI.", img: "assets/images/certificate-image/ibm.png", pdf: "assets/certificate/GettingStartedwithArtificialIntellige-IBM.pdf" },
+        { issuer: "IBM", title: "Web Development Fundamentals", desc: "HTML, CSS, JavaScript, and the basics of web development, emphasizing responsive and accessible websites.", img: "assets/images/certificate-image/ibm.png", pdf: "assets/certificate/WebDevelopmentFundamentals-IBM.pdf" },
+        { issuer: "Oracle", title: "OCI 2025 Certified AI Foundations Associate", desc: "Foundational knowledge of AI and ML concepts within Oracle Cloud Infrastructure, including key services, model deployment, and responsible AI principles. Certified by Oracle University.", img: "assets/images/certificate-image/oracle.jpg", pdf: "assets/certificate/oracle_foundation_certificate.pdf" },
+        { issuer: "Oracle", title: "OCI 2025 Certified Generative AI Professional", desc: "Designing, training, and deploying Generative AI models using OCI — LLMs, prompt engineering, fine-tuning, and responsible AI. Certified by Oracle University.", img: "assets/images/certificate-image/oracle.jpg", pdf: "assets/certificate/oracle_genAI_certificate.pdf" },
+        { issuer: "BCG X", title: "GenAI Job Simulation", desc: "A virtual experience simulating real-world use of Generative AI in business consulting: prompt crafting, analysis, and ethical use.", img: "assets/images/certificate-image/BCG_X.jpg", pdf: "assets/certificate/BCG_certificate.pdf" },
+        { issuer: "TCS iON", title: "TCS iON Career Edge — Young Professional", desc: "Employability program covering business etiquette, communication, soft skills, and workplace readiness. Certified by TCS iON.", img: "assets/images/certificate-image/tcs.png", pdf: "assets/certificate/TcsIon.pdf" },
+        { issuer: "Accenture", title: "Developer and Technology Job Simulation", desc: "A hands-on virtual simulation solving problems using software development and business technology insights. Certified by Accenture.", img: "assets/images/certificate-image/accenture.jpg", pdf: "assets/certificate/Accenture%20certificate.pdf" },
+        { issuer: "AWS", title: "Solution Architecture Job Simulation", desc: "Simulates an AWS solution architect role: cloud infrastructure design, security, and cost optimization. Certified by AWS.", img: "assets/images/certificate-image/aws.jpg", pdf: "assets/certificate/AWS%20certificate.pdf" },
+        { issuer: "LinkedIn Learning", title: "What Is Generative AI?", desc: "Introduces the fundamentals of Generative AI, its capabilities, and its role in the modern tech landscape.", img: "assets/images/certificate-image/linkedin.jpg", pdf: "assets/certificate/National%20Association%20of%20State%20Boards%20of%20Accountancy%20(NASBA).pdf" },
+        { issuer: "LinkedIn Learning", title: "Agentic AI: Business Implications and Ethical Insights", desc: "How agentic AI systems interact with humans, ethical considerations, and how businesses can leverage them responsibly.", img: "assets/images/certificate-image/linkedin.jpg", pdf: "assets/certificate/linkedin-Agentic%20Ai.pdf" },
+        { issuer: "LinkedIn Learning", title: "Prompt Engineering for Generative AI (2023)", desc: "Techniques for crafting effective prompts for generative AI models like ChatGPT or Claude.", img: "assets/images/certificate-image/linkedin.jpg", pdf: "assets/certificate/linkedin-Prompt%20engineering.pdf" },
+        { issuer: "NextWave", title: "Build Your Own Generative AI Model", desc: "Training and deploying a custom Generative AI model using open-source tools. Certified by NextWave.", img: "assets/images/certificate-image/nextwave.png", pdf: "assets/certificate/next%20certificate.pdf" }
+      ];
+      var grid = document.getElementById("cert-grid");
+      if (!grid) return;
+      grid.innerHTML = certs.map(function (c) {
+        return '<article class="cert-card" data-reveal>' +
+          '<div class="cert-thumb"><img src="' + c.img + '" alt="' + c.issuer + ' certificate" loading="lazy" decoding="async"></div>' +
+          '<div class="cert-body"><span class="cert-issuer-pill">' + c.issuer + '</span>' +
+          "<h3>" + c.title + "</h3><p>" + c.desc + "</p>" +
+          '<a class="btn btn-ghost" style="width:100%" href="' + c.pdf + '" data-pdf data-pdf-title="' +
+          c.title.replace(/"/g, "&quot;") + '" target="_blank" rel="noopener">View Certificate</a></div></article>';
+      }).join("");
+    })();
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
 </html>

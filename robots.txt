@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pratham-portfolio-08.onrender.com/sitemap.xml
